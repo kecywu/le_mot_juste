@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Deliberately NOT ignored:
+#   texts/     — public-domain sources, small, needed for reproducibility
+#   passages/  — passage registries and raw model outputs are the evidence base
+#   analysis/  — the actual work

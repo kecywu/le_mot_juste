@@ -1,0 +1,20 @@
+slug: 04-combray
+
+# Passages are added here BEFORE any model is run on them (methodology §2, anti-cherry-picking).
+# `why_selected` is written in your own words during close reading, not retrofitted afterwards.
+
+passages: []
+
+# Template — copy, fill, uncomment:
+#
+# - id: horla-01
+#   work: Le Horla
+#   locator: "diary entry, 8 mai"
+#   french: |
+#     ...verbatim French text...
+#   reference_en: |
+#     ...same passage from the public-domain translation...
+#   why_selected: >
+#     What this passage is doing psychologically, and why its rendering is hard.
+#     At least a sentence — this is the evidence that selection was principled.
+#   selected_on: "2026-08-__"
